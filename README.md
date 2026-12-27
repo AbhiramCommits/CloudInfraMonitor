@@ -35,6 +35,7 @@ python main.py
 ### Docker Compose
 
 ```bash
+cp .env.example .env
 docker compose up --build
 ```
 
@@ -80,9 +81,3 @@ CloudInfraMonitor/
   docker-compose.yml
   prometheus.yml
 ```
-
-## Grafana Dashboard
-
-> Screenshot placeholder — replace with your dashboard image.
-
-![Grafana Dashboard](docs/dashboard.png)
